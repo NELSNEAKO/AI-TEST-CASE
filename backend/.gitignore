@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.pid.lock
+
+# Dependencies
+node_modules/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Build/cache
+coverage/
+.nyc_output/
+.cache/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local vector database / temp data
+.lancedb/
+*.lance
+*.sqlite
+*.db
+
+# Optional local exports
+exports/
